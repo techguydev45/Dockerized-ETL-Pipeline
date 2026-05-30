@@ -1,0 +1,9 @@
+services:
+  crypto-etl:
+    build: .
+    image: crypto-etl
+    container_name: crypto-etl
+    volumes:
+      - ./data:/app/data
+    environment:
+      - OUTPUT_DIR=/app/data
